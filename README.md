@@ -1,6 +1,6 @@
-# Vercel AI SDK + Scalekit Agent Auth
+# Vercel AI SDK + Scalekit
 
-A daily briefing agent that reads your Google Calendar and Gmail, built in both TypeScript and Python. Uses [Scalekit Agent Auth](https://docs.scalekit.com/agent-auth/quickstart/) to manage OAuth tokens so you never handle credentials manually.
+A daily briefing agent that reads your Google Calendar and Gmail, built in both TypeScript and Python. Uses [Scalekit](https://docs.scalekit.com/agentkit/quickstart/) to manage OAuth tokens so you never handle credentials manually.
 
 Scalekit provides auth and actions on behalf of users, with 600+ connectors and 35,000+ tools.
 
@@ -55,7 +55,7 @@ cp typescript/.env.example python/.env
 Fill in your credentials:
 
 ```env
-SCALEKIT_ENV_URL=https://your-env.scalekit.dev
+SCALEKIT_ENVIRONMENT_URL=https://your-env.scalekit.dev
 SCALEKIT_CLIENT_ID=skc_...
 SCALEKIT_CLIENT_SECRET=...
 
@@ -127,6 +127,6 @@ Use this for speed — no API docs to read, no request building. Scalekit handle
 
 ## Learn more
 
-- [Agent Auth quickstart](https://docs.scalekit.com/agent-auth/quickstart/) — connect your first user in minutes
-- [Calling tools via Scalekit SDK](https://docs.scalekit.com/agent-auth/tools/agent-tools-quickstart/) — direct execution, modifiers, and agentic tool calling
-- [All supported connectors](https://docs.scalekit.com/guides/integrations/agent-connectors/) — Gmail, Google Calendar, Slack, Notion, and more
+- [AgentKit quickstart](https://docs.scalekit.com/agentkit/quickstart/) — connect your first user in minutes
+- [Calling tools via Scalekit SDK](https://docs.scalekit.com/agentkit/tools/scalekit-optimized-tools/) — direct execution, modifiers, and agentic tool calling
+- [All supported connectors](https://docs.scalekit.com/agentkit/connectors/) — Gmail, Google Calendar, Slack, Notion, and more
