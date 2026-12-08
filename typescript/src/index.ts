@@ -1,14 +1,13 @@
 import { generateText, tool } from 'ai';
 import { anthropic } from '@ai-sdk/anthropic';
-import { ScalekitClient } from '@scalekit-sdk/node';
-import { ConnectorStatus } from '@scalekit-sdk/node/lib/pkg/grpc/scalekit/v1/connected_accounts/connected_accounts_pb.js';
+import { ScalekitClient, ConnectorStatus } from '@scalekit-sdk/node';
 import { z } from 'zod';
 import 'dotenv/config';
 
 const USER_ID = 'user_123';
 
 const scalekit = new ScalekitClient(
-  process.env.SCALEKIT_ENV_URL!,
+  process.env.SCALEKIT_ENVIRONMENT_URL!,
   process.env.SCALEKIT_CLIENT_ID!,
   process.env.SCALEKIT_CLIENT_SECRET!,
 );
@@ -113,7 +112,7 @@ async function main() {
               max_results: maxResults,
             },
           });
-          return response.data?.toJson() ?? {};
+          return response.data ?? {};
         },
       }),
     },

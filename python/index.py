@@ -13,7 +13,7 @@ USER_ID = "user_123"
 scalekit_client = scalekit.client.ScalekitClient(
     client_id=os.environ["SCALEKIT_CLIENT_ID"],
     client_secret=os.environ["SCALEKIT_CLIENT_SECRET"],
-    env_url=os.environ["SCALEKIT_ENV_URL"],
+    env_url=os.environ["SCALEKIT_ENVIRONMENT_URL"],
 )
 actions = scalekit_client.actions
 
